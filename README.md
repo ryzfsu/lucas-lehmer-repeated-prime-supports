@@ -2,7 +2,7 @@
 
 Ruiyi Zhang
 
-DOI: [DOI pending]
+DOI: [10.5281/zenodo.24876769](https://doi.org/10.5281/zenodo.24876769)
 
 [Paper](main.pdf) · [LaTeX source](source/) · [Supplementary calculation](supplement/finite_check.py) · [Transcript](supplement/finite_check.txt)
 
@@ -84,13 +84,16 @@ Python 3.12.3). The paper builds from `source/main.tex` with `latexmk -pdf` and 
 ## Citation
 
 Ruiyi Zhang, *A complete classification of repeated prime supports in Lucas and Lehmer sequences*,
-preprint, 2026. [CITATION.cff](CITATION.cff)
+preprint, Zenodo, 2026. https://doi.org/10.5281/zenodo.24876769 [CITATION.cff](CITATION.cff)
 
 ```bibtex
 @misc{zhang2026lucaslehmersupports,
   author = {Zhang, Ruiyi},
   title  = {A complete classification of repeated prime supports in {Lucas} and {Lehmer} sequences},
-  year   = {2026},
-  note   = {Preprint}
+  year      = {2026},
+  publisher = {Zenodo},
+  note      = {Preprint},
+  doi       = {10.5281/zenodo.24876769},
+  url       = {https://doi.org/10.5281/zenodo.24876769}
 }
 ```

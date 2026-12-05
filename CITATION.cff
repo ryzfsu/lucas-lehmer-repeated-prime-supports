@@ -9,6 +9,9 @@ authors:
 license:
   - CC-BY-4.0
   - Apache-2.0
+doi: 10.5281/zenodo.24876769
+url: "https://doi.org/10.5281/zenodo.24876769"
+date-released: 2026-12-05
 repository-code: "https://github.com/ryzfsu/lucas-lehmer-repeated-prime-supports"
 preferred-citation:
   type: article
@@ -19,3 +22,7 @@ preferred-citation:
       affiliation: Independent Researcher
       orcid: "https://orcid.org/0009-0003-3110-8524"
   year: 2026
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.24876769
+  url: "https://doi.org/10.5281/zenodo.24876769"

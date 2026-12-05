@@ -1,0 +1,100 @@
+\section{Supports at powers and Lehmer numbers}\label{sec:elementary}
+Put \(z=\alpha/\beta\) and \(x=w-2=z+z^{-1}\). Let
+\(C_0=2,\ C_1=X,\ C_{n+2}=XC_{n+1}-C_n\).
+Then \(C_n(x)=z^n+z^{-n}\) and \(w_n=2+C_n(x)\).
+We call \(\alpha^g,\beta^g\) the pair at \(g\). Replacing the original
+roots by this pair replaces \(w\) by \(w_g\) and \(D_n\) by \(D_{gn}\).
+
+The gcd law is the only input from \cite{LSE} used in the classification.
+\begin{lemma}[{\cite[Lemma~2.1]{LSE}}]
+\label{thm:elementary}
+For all positive \(i,j\), \(D_{\gcd(i,j)}=\gcd(D_i,D_j)\).
+\end{lemma}
+\begin{proof}
+At a prime above
+a rational prime \(q\) in the splitting field let \(\nu\) be the
+integer-normalized valuation and \(\mathfrak p\) its maximal ideal.
+We have \(\delta_n=-(z^n-1)^2/(4z^n)\).
+If \(\nu(z)\ne0\), then \(\nu(\delta_n)=-n|\nu(z)|-2\nu(2)<0\)
+and \(q\) divides no \(D_n\). If \(\nu(z)=0\), then \(q\mid D_n\)
+exactly when \(z^n=1\bmod\mathfrak p^{\,\nu(2)+1}\).
+Such \(n\) are the multiples of the order of the image of \(z\) in
+the finite unit group of this quotient. A prime therefore divides
+both \(D_i,D_j\) exactly when it divides \(D_{\gcd(i,j)}\).
+\end{proof}
+
+The gcd identity implies \(D_i\mid D_j\)
+for \(i\mid j\). Taking the gcd with the least index \(g\) of a fiber
+shows that \(g\) divides every member. If a proper divisor \(d\) of \(g\)
+has the same support, then so does \(g/r\) for every prime \(r\mid g/d\).
+
+For a fixed \(g\), write \(w_g=A/B\) in the convention of
+Theorem~\ref{thm:main} and set \(M=A-4B\). Choose
+\(\lambda,\mu=(\sqrt A\pm\sqrt M)/2\). They are roots of
+\(X^4+(2B-A)X^2+B^2\). Since \((\lambda+\mu)^2=A,\ \lambda\mu=B\), and
+\(\lambda/\mu+\mu/\lambda=w_g-2\), the quotient \(\lambda/\mu\) equals \(z^g\) or \(z^{-g}\).
+Hence \((\lambda,\mu)\) is a Lehmer pair. Its Lehmer number \(L_n\) is the
+quotient of \(\lambda^n-\mu^n\) by \(\lambda-\mu\) at odd \(n\) and by \(\lambda^2-\mu^2\)
+at even \(n\). Consequently
+\begin{equation}\label{eq:lehmer-support}
+ -4B^n\delta_{gn}=E_n L_n^2,\qquad
+ E_n=\begin{cases}M&n\text{ odd},\\AM&n\text{ even}.\end{cases}
+\end{equation}
+At a prime above a divisor of \(B\), one root vanishes in the residue
+field and the other is a unit. Thus \(L_n\) and \(E_n\) are both
+coprime to \(B\). Hence the reduced numerator of \(\delta_{gn}\) has absolute value
+\( |E_n|L_n^2/\gcd(4,|E_n|L_n^2)\).
+
+Recall that a prime divisor of \(L_n\) is primitive if it divides
+neither \((\lambda^2-\mu^2)^2=AM\) nor any earlier \(L_j\). The pair is
+\(n\)-defective if \(L_n\) has no primitive divisor.
+At \(n=2\) one has \(L_2=1\), so every pair is \(2\)-defective.
+The factor \(A\) in \eqref{eq:lehmer-support} introduces
+every odd prime dividing \(A\). If \(A=1\), then \(E_2=E_1\)
+and \(D_{2g}=D_g\). For \(A=2^a\) with \(a=1,2,\) or
+\(a\ge3\), respectively, \(v_2(M)\) is \(1,\ \ge3,\) or \(2\).
+Cancelling \(4\) introduces \(2\) only in the last case.
+This gives row \(2\) of Table~\ref{tab:steps}. At \(n=3\), \(L_3=A-B\)
+is coprime to \(A\), and \(\gcd(|A-B|,|M|)=\gcd(|A-B|,3)\).
+Hence 3-defectiveness is equivalent to \(|A-B|=3^e\), \(e\ge0\).
+Equal supports also occur when \(2\) is a primitive divisor of \(L_3\).
+When \(A-B\) is
+even, \(M\) is odd, and \(2\) enters the reduced numerator exactly
+when \(4\mid A-B\). Thus \(|A-B|=2\cdot3^e\) also gives equal supports.
+
+\begin{lemma}\label{lem:prime-defect}
+For every prime \(p\ge5\), one has
+\[
+ D_{gp}=D_g\quad\Longleftrightarrow\quad |L_p|\in\{1,p\}
+ \quad\Longleftrightarrow\quad (\lambda,\mu)\text{ is }p\text{-defective}.
+\]
+\end{lemma}
+\begin{proof}
+The first equivalence also appears in \cite[Lemma~2.2]{LSE}.
+Work in the residue field at a prime above a prime
+divisor \(q\) of \(L_p\). We already know \(q\nmid B\).
+The case \(q=2\) cannot occur. For even \(A\) the roots coincide at
+a unit modulo \(2\), and the odd difference quotient is a unit.
+For odd \(A,B\) the roots reduce to the two roots of \(T^2+T+1\),
+so their quotient has order \(3\). For odd \(q\mid A\) one has
+\(\lambda=-\mu\ne0\) in the residue field, and again \(q\nmid L_p\).
+
+Put \(m=(p-1)/2\). The expansion
+\[
+ 2^{p-1}L_p=\sum_{r=0}^{m}\binom p{2r+1}A^{m-r}M^r
+\]
+shows that a prime dividing both \(M\) and \(L_p\) equals \(p\).
+Conversely, reduction modulo \(p\) gives \(2^{p-1}L_p\equiv M^m\).
+If \(p\mid M\), the term \(pA^m\) has valuation one. Each intermediate
+term is divisible by \(pM\) and the last term by \(M^2\), since \(m\ge2\).
+Thus \(p\mid L_p\) exactly when \(p\mid M\), and then \(v_p(L_p)=1\).
+
+Every remaining \(q\mid L_p\) avoids \(ABM\). The quotient \(\lambda/\mu\)
+has order \(p\) in the residue field, since its \(p\)-th power is one
+and \(\lambda-\mu\) is a unit. Both Lehmer denominators are units, so \(q\)
+divides no \(L_j\) with \(1\le j<p\) and is primitive.
+By \eqref{eq:lehmer-support}, precisely these odd primes are new in
+\(D_{gp}\). A factor \(p\) dividing \(M\) already occurs in \(D_g\),
+and \(L_p\) is odd. The valuation just computed gives both equivalences.
+\end{proof}
+Since \(L_5=A^2-3AB+B^2\), this gives row \(5\).

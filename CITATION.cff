@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "A complete classification of repeated prime supports in Lucas and Lehmer sequences"
+authors:
+  - family-names: Zhang
+    given-names: Ruiyi
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0003-3110-8524"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+repository-code: "https://github.com/ryzfsu/lucas-lehmer-repeated-prime-supports"
+preferred-citation:
+  type: article
+  title: "A complete classification of repeated prime supports in Lucas and Lehmer sequences"
+  authors:
+    - family-names: Zhang
+      given-names: Ruiyi
+      affiliation: Independent Researcher
+      orcid: "https://orcid.org/0009-0003-3110-8524"
+  year: 2026

@@ -1,0 +1,49 @@
+Carmichael proved the gcd law and determined the exceptional indices for
+ordinary real Lucas terms \cite[Theorems VI and XXIII]{Carmichael}.
+Durst gave the rank criterion and determined the exceptional indices for
+real Lehmer terms \cite[Theorems 1.0 and 2.1]{Durst}. McDaniel gives
+the corresponding gcd identities for the terms \cite{McDaniel}.
+For integer Chebyshev arguments, Bara\'nczuk classified first occurrences
+in \(T_n(x)-1\) \cite[Theorem 1]{Baranczuk}. For powers of real quadratic
+units, Flatters studies primitive primes in \(N(\alpha^n-1)\)
+\cite{Flatters}. Stewart bounds the greatest prime factor of large
+Lucas and Lehmer numbers \cite{Stewart}.
+
+Corrales-Rodrig\'a\~nez and Schoof studied the support problem for two
+elements of a number field \cite{CS}. Ska{\l}ba compares the supports
+of two products of terms \(1-a^n\) at every \(n\) \cite{Skalba}. For
+independent integer bases \(a,b>1\), Bugeaud, Corvaja and Zannier bound
+\(\gcd(a^n-1,b^n-1)\) \cite{BCZ}. Here we fix one pair and compare two
+indices.
+
+The author's earlier paper \cite{LSE} gives the gcd law, the real case
+and the case of nonreal roots of square norm. Its proof is formalized in
+Lean~4. For the remaining pairs, \cite[Theorem~1.4]{BHV2001} bounds a
+repeated index by \(30\). A term without a primitive divisor can collect
+its primes from several earlier terms. Comparing its support with each
+earlier support reduces the bound to \(13\). We then determine which
+multipliers pass together and which values of \(w_g\) occur at a proper
+power. This gives the multiplicities in Table~\ref{tab:fibers}.
+
+The largest fiber is related to the Ramanujan--Nagell equation.
+At \(P=1,Q=2\),
+\[
+ v_j^2+7u_j^2=2^{j+2}.
+\]
+When \(|u_j|=1\), Nagell's solution of \(x^2+7=2^n\) leaves
+\(j=1,2,3,5,13\) \cite[pp.~62--64]{Nagell}. The recurrence gives
+\(|u_j|=1\) at each. Banwait formalized Nagell's theorem \cite{Banwait}.
+At \(j=7\) one has \(u_7=7\), and again \(D_7=7\).
+
+We record four published results in the forms used below.
+\begin{itemize}
+\item[(F1)] The gcd law \cite[Lemma~2.1]{LSE} is Lemma~\ref{thm:elementary}.
+\item[(F2)] The primitive-divisor theorem \cite[Theorem~1.4]{BHV2001}
+gives Lemma~\ref{lem:bhv}.
+\item[(F3)] The finite list \cite[Theorem~1(ii) and Table~2]{Voutier1995}
+gives Lemma~\ref{lem:voutier95}.
+\item[(F4)] The corrected families \cite[Theorem~1 and Table~2]{Voutier2025}
+are recorded in Lemma~\ref{lem:voutier25}. Sections~\ref{sec:elementary}
+and~\ref{sec:composites} decide support equality at these indices directly.
+\end{itemize}
+The use of AI tools is described at the end of the paper.

@@ -1,0 +1,209 @@
+\section{Classification by fiber size}\label{sec:fibers}
+
+\subsection{Intersections}
+
+Fix the least index \(g\) of a fiber and write \(w_g=A/B\).
+The gcd identity puts every member at an index \(gk\). Thus the fiber
+is \(g\bigl(\{1\}\cup K(g)\bigr)\), where \(K(g)\) is the set of
+multipliers passing at \(g\). We call \(k\) the relative index of \(gk\)
+and \(\{1\}\cup K(g)\) the relative fiber. Rows \(4,7,9,13\) give eight
+parameters. Substitution in the other rows gives
+\[
+  \begin{array}{c|cccc}
+   w_g&4/3&1/2&1/5&3/2\\
+   K(g)&\{2,3,4\}&\{2,3,5,7,13\}&\{2,7\}&\{3,5,7\}\\[3pt]
+   w_g&5/3&13/4&14/9&5/2\\
+   K(g)&\{3,7\}&\{3,7\}&\{7\}&\{3,5,9\}.
+  \end{array}
+\]
+Every other fiber with at least three relative indices requires two or
+more of rows \(2,3,5\). Write \(d=A-B\) and \(c=A^2-3AB+B^2\).
+
+For rows \(2\) and \(5\), we have \(A\in\{1,2,4\}\),
+\(c\in\{-5,-1,1,5\}\), and \((2B-3A)^2=5A^2+4c\).
+Taking the integer square roots for these twelve choices and retaining
+\(B\ne0\) coprime to \(A\) gives respectively
+\[
+  B\in\{-1,1,2,3,4\},\qquad B\in\{1,3,5\},\qquad B\in\{1,11\}.
+\]
+After discarding quotients of finite order and the six-member case \(1/2\),
+row \(3\) passes at
+\(-1,1/3,1/4,2/5,2/3\) and fails only at \(4/11\).
+
+For rows \(3\) and \(5\), put \(y=A+B\). Then \(y^2-5d^2=-4c\) and
+\(\eta=(y+d\sqrt5)/2\) lies in \(\mathbb Z[\phi]\), where
+\(\phi=(1+\sqrt5)/2\). If \(\lvert c\rvert=1\), then \(\eta\) is a unit.
+If \(\lvert c\rvert=5\), then \(5\mid y\) and \(y/5\equiv d\bmod 2\).
+Thus \(\eta/\sqrt5=(d+(y/5)\sqrt5)/2\) is an integral unit.
+Every unit here is \(\pm\phi^k\). Indeed, multiplication by a sign and a
+power of \(\phi\) puts its real value \(\xi\) in \([1,\phi)\).
+If \(1<\xi<\phi\), its integral trace \(\xi+1/\xi\) or \(\xi-1/\xi\) lies in
+\((2,\sqrt5)\) or \((0,1)\), respectively. Hence \(\xi=1\).
+
+Let \(\psi=(1-\sqrt5)/2\), \(F_n=(\phi^n-\psi^n)/\sqrt5\) and
+\(V_n=\phi^n+\psi^n\). Comparing coefficients in the two unit equations
+gives \(\lvert d\rvert=F_n\) or \(V_n\) with \(n=\lvert k\rvert\).
+The recurrence \(U_{n+2}=U_{n+1}+U_n\) modulo \(3\), with initial pairs
+\((0,1)\) and \((2,1)\), returns to both initial pairs after eight steps.
+It gives \(3\mid F_n\) exactly for \(4\mid n\), and \(3\mid V_n\) exactly
+for \(n\equiv 2\bmod 4\). In \(\mathbb Z[\phi]/3\), the quotient
+\((x^m-y^m)/(x-y)\), evaluated as a polynomial at \(x=y\), equals
+\(my^{m-1}\). The quotient \((x^m+y^m)/(x+y)\) evaluated at \(x=-y\)
+has the same value for odd \(m\).
+
+If \(9\mid F_n\) and \(n>0\), write \(n=4m\). Since \(F_4=3\) and
+\(\phi^4-\psi^4=3\sqrt5\), the first quotient gives
+\(F_{4m}/F_4\equiv m\psi^{4(m-1)}\bmod 3\). The factor \(\psi\) is a
+unit, so \(3\mid m\) and \(F_{12}=144\) divides \(F_n\).
+If \(27\mid V_n\), write \(n=2m\) with \(m\) odd. Since \(V_2=3\), the
+second quotient gives \(3\mid m\). Now write \(n=6k\) with \(k\) odd.
+Since \(V_6=18\), the same argument gives \(3\mid k\).
+Thus \(n/18\) is odd and \(V_{18}=5778\), a multiple of \(107\), divides
+\(V_n\). Both power quotients above are polynomials with integer coefficients.
+Evaluated at the indicated powers of \(\phi,\psi\), they are rational
+algebraic integers, hence integers.
+Consequently \(F_n\) of the form \(3^e\) or \(2\cdot3^e\) is at most \(6\),
+and \(V_n\) of this form is at most \(18\). Reading the two increasing
+sequences from index \(2\), and including indices \(0,1\), leaves
+\(\lvert d\rvert\in\{1,2,3,18\}\).
+
+For each of these four values, test \(y^2=5d^2-4c\) at \(c=\pm1,\pm5\)
+and form \((A,B)=((y+d)/2,(y-d)/2)\) with both signs of \(y,d\).
+After the coprimality, sign and infinite-order conditions, the four resulting
+lists of \(A/B\) are
+\[
+  (1/2,2/3,3/2),\quad (-1,1/3),\quad (1/4,2/5,5/2),\quad
+  (11/29,29/11).
+\]
+Only the last two parameters give the relative fiber \(\{1,3,5\}\).
+For rows \(2\) and \(3\) the intersection is explicit in \(A,d\).
+Deleting the parameters \(-1,1/4,1/3,2/5,1/2,2/3,4/3\) with larger
+fibers gives the relative \(\{1,2,3\}\) family and completes the list
+of relative fibers with at least three members.
+
+\subsection{Least indices}
+
+For a fiber with at least two members let \(k_{\max}\) denote its largest relative index.
+The absolute bound gives \(gk_{\max}\le13\). Furthermore
+\[
+ w_g=2+C_g(w-2),\qquad w_{2j}=(w_j-2)^2.
+\]
+Since \(2+C_g(X-2)\) is monic integral of degree \(g\), the positive
+reduced denominator of \(w_g\) is the \(g\)-th power of the positive
+reduced denominator of \(w\). Indeed, after clearing denominators, the
+leading term is coprime to the original denominator.
+
+The six-member fiber has relative index \(13\), so \(g=1\).
+For four members we have \(g\le3\). When \(g=3\) only the relative
+list \(\{1,2,3,4\}\) fits. Its parameter \(4/3\) has denominator \(3\),
+which is not a cube.
+When \(g=2\), \(w_g\) is a rational square. Among the eight four-member
+parameters only \(1/4\) is a square, whence \((w-2)^2=1/4\) gives
+\(w=3/2,5/2\). At both parameters row \(2\) fails at index \(1\), so
+\(2\) is the least index. Each contributes the fiber
+\(\{2,4,6,10\}\), giving ten four-member fibers in total.
+
+Of the exact triples, those ending at relative index \(7\) force \(g=1\).
+Those ending at \(5\) allow at most \(g=2\), and their values
+\(w_g=4/11,11/29,29/11\) are not squares.
+For a relative triple \(\{1,2,3\}\) we have \(g\le4\). At even \(g\)
+write \(w_g=r^2/t^2\) with coprime positive \(r,t\). Rows \(2,3\) give
+\(r\in\{1,2\}\) and
+\(\lvert t^2-r^2\rvert\in\{3^e,2\cdot3^e:e\ge0\}\).
+For \(t=1\) the quotient has finite order. For \(r=1\) and odd \(t>1\),
+\(8\mid t^2-1\). For \(r=1\) and even \(t\), the coprime positive odd
+factors \(t-1,t+1\) force \(t-1=1\). This gives \(w_g=1/4\), already a
+four-member parameter. For \(r=2\), odd \(t\ge3\) gives coprime positive
+odd factors \(t-2,t+2\). The smaller must be \(1\), but at \(t=3\) the
+larger is \(5\).
+
+For \(g=3\) write \(w=A_1/B_1\) in lowest terms with \(A_1>0\)
+and signed \(B_1\). Then \(w_3=A_1(A_1-3B_1)^2/B_1^3\) is reduced.
+Row \(2\) at \(g\) would give \(A_1(A_1-3B_1)^2\in\{1,2,4\}\).
+Thus \(A_1\in\{1,2,4\}\).
+For \(A_1=1\) this requires \(\lvert 1-3B_1\rvert=1\) or \(2\).
+For \(A_1=2,4\) it requires \(\lvert A_1-3B_1\rvert=1\). In each case
+the only nonzero integral \(B_1\) is \(1\), so the quotient has finite order.
+Consequently every exact triple begins at index \(1\).
+
+\subsection{Supports and the remaining sizes}
+
+At \(g\), with \(w_g=A/B\), reduction of \((4B-A)/(4B)\) gives
+\[
+ D_g=\operatorname{rad}\!\left(
+  \frac{|A-4B|}{\gcd(|A-4B|,4)}\right).
+\]
+At the two four-member fibers beginning at \(2\) we have \(w_2=1/4\),
+so this formula gives \(D_2=15\).
+Each stated parameter \(A/B\) is realized by the roots of
+\(T^2-AT+AB\), with the exchange involution if this polynomial splits.
+Within the infinite triple family, take \(A=1,\ B=1+3^e\) with \(e\ge2\).
+The discriminant is negative. The value \(w-2\) is not an integer,
+so the quotient has infinite order.
+Rows \(2,3\) pass, and none of the seven deleted parameters has
+the form \(1/B\) with \(B\ge10\). Thus these are exact triples.
+Writing \(m=e-1\), their radical is
+\(\operatorname{rad}(3(1+4\cdot3^m))\).
+Given a finite set of primes \(S\), take \(m>0\) divisible by \(20\)
+and by \(p-1\) for each \(p\in S\setminus\{2,3,5\}\).
+Then \(1+4\cdot3^m\) is coprime to \(6\), is \(5\bmod 25\), and is
+\(5\bmod p\) at the indicated primes. Since it exceeds \(5\), it has a
+prime factor outside \(S\). Thus infinitely many support radicals occur.
+
+The fiber with least index \(g\) is a singleton exactly when all multiplier tests fail at \(g\).
+For a pair \(\{g,gk\}\), a composite \(k\) would force a third member
+by divisibility. Row \(13\) always belongs to the six-member fiber, so an
+exact pair requires exactly one passing row among all seven, labeled
+\(2,3,5\), or \(7\). The eight parameters of rows \(4,7,9,13\) show
+that an exact pair with multiplier \(7\) has \(w_g=14/9\), and \(7g\le13\)
+gives \(g=1\).
+The examples with multiplier \(2,3,5\) follow by the same tests at
+\((w,g)=(5/3,2),(10,1),(7/3,1)\), respectively. Every \(g>13\) gives a
+singleton by the absolute bound.
+
+\subsection{Norm one and norm minus one}
+
+On the two norm classes \(Q\in\pm(\mathbb Q^\times)^2\), rational
+rescaling puts \(Q=1\) or \(Q=-1\), respectively. Then \(w=\pm P^2\).
+Among the finite entries in Table~\ref{tab:fibers}, only \(1/4\)
+is a square and only \(-1\) is the negative of a square. In particular,
+the parameters \(3/2,5/2\) for the fiber \(\{2,4,6,10\}\) have odd
+\(2\)-adic valuation, which excludes both signs of a rational square. The argument
+above for \(w_g=r^2/t^2\) excludes every positive square from the
+exact triple family. For \(w=-r^2/t^2\) in lowest terms, row \(3\)
+requires \(r^2+t^2=3^e\) or \(2\cdot3^e\).
+This sum is nonzero modulo \(3\), since \(r,t\) are coprime.
+Thus \(r^2+t^2=2\), giving \(w=-1\), already a four-member fiber.
+The two norm classes therefore have exactly the following exceptions
+to multiplicity at most two.
+
+At \(Q=1\), write \(|v_j|/2=m_j/n_j\) with \(m_j,n_j\) coprime
+and positive. Let \((c_j,d_j)\)
+be the reduced numerator and denominator of \(\lvert n_j-m_j\rvert/(n_j+m_j)\).
+Then \(\delta_j=(n_j^2-m_j^2)/n_j^2\) is reduced, and
+\[
+ c_jd_j=\frac{|n_j^2-m_j^2|}{\gcd(n_j-m_j,n_j+m_j)^2}.
+\]
+The gcd is \(1\) or \(2\). In the latter case \(m_j,n_j\) are odd and
+\(8\mid n_j^2-m_j^2\), so \(\rad(c_jd_j)=D_j\) in both cases.
+At \(w=1/4\) we may take \(P=1/2\) and \(\alpha=(1+\sqrt{-15})/4\).
+Its initial half-trace is \(1/4\), hence \((c_1,d_1)=(3,5)\).
+At indices \(1,2,3,5\) the trace recurrence gives the pairs
+\((3,5),(1,15),(5,27),(3,125)\), all with radical \(15\).
+
+At \(Q=-1\) and \(w=-1\), take \(P=1\), so
+\(\alpha=(1+\sqrt5)/2\). The absolute reduced numerators of \(\delta_j\)
+at \(j=1,2,3,5\) are \(5,5,5,125\), giving radical \(5\).
+At each of these two parameters Table~\ref{tab:fibers} gives exactly
+the four indicated indices and bounds every other fiber by two.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+The gcd identity of Lemma~\ref{thm:elementary} shows that the least
+member of a fiber divides every member. Section~\ref{sec:classical}
+gives the sharp bound on the later of two distinct indices with equal support.
+Sections~\ref{sec:elementary} and~\ref{sec:classical} give the prime
+rows of Table~\ref{tab:steps} at every positive index.
+Section~\ref{sec:composites} gives its composite rows.
+Applying these tests at the least index in Section~\ref{sec:fibers}
+gives Table~\ref{tab:fibers}, including the unique fiber of maximum size.
+\end{proof}

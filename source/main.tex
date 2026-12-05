@@ -1,0 +1,151 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,booktabs}
+\usepackage[hidelinks]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\DeclareMathOperator{\rad}{rad}
+\DeclareMathOperator{\num}{num}
+\title[Repeated prime supports in Lucas and Lehmer sequences]{A complete classification of repeated prime supports in Lucas and Lehmer sequences}
+\author{Ruiyi Zhang}
+\address{Independent Researcher, Columbia, Maryland, USA}
+\email{ryzfsu@gmail.com}
+\date{December 5, 2026}
+\subjclass[2020]{Primary 11B39; Secondary 11A51, 11D61}
+\keywords{Lucas sequence, Lehmer number, primitive divisor, prime support}
+\hypersetup{pdftitle={A complete classification of repeated prime supports in Lucas and Lehmer sequences},
+ pdfauthor={Ruiyi Zhang},pdfsubject={Lucas and Lehmer sequences},
+ pdfkeywords={Lucas sequence, Lehmer number, primitive divisor, prime support}}
+\begin{document}
+\begin{abstract}
+Let \(\alpha,\beta\) be the roots of a quadratic polynomial over the
+rationals. The roots may be rational. Suppose their quotient has
+infinite order. At each positive index \(n\) take the primes dividing
+the reduced numerator of the normalized discriminant of
+\(\alpha^n,\beta^n\). We determine when two distinct indices give the
+same set. Both indices are then at most \(13\). For \(X^2-X+2\), the set
+\(\{7\}\) occurs at \(1,2,3,5,7,13\). A set occurs six times only for
+\((\alpha+\beta)^2/(\alpha\beta)=1/2\). Exactly ten pairs consisting
+of a parameter value and a set of primes have four indices. We list all
+sets occurring three times, including an infinite family with infinitely
+many distinct sets. The proof uses the primitive-divisor theorem of Bilu,
+Hanrot and Voutier and Voutier's 1995 finite table. We also compare the
+small-index tests with Voutier's corrected parametric families.
+\end{abstract}
+\maketitle
+\enlargethispage{2pt}
+
+\section{The classification}
+Let \(\alpha,\beta\) be the roots of \(X^2-PX+Q\), with \(P,Q\in\Q\),
+\(Q\ne0\), and \(\alpha/\beta\) of infinite order. The polynomial may
+split over \(\Q\). Write \(u_n=(\alpha^n-\beta^n)/(\alpha-\beta)\)
+and \(v_n=\alpha^n+\beta^n\). Each sequence satisfies the recurrence
+\(a_{n+2}=Pa_{n+1}-Qa_n\). Put
+\[
+ w_n=\frac{v_n^2}{Q^n},\qquad
+ \delta_n=1-\frac{w_n}{4}=-\frac{(P^2-4Q)u_n^2}{4Q^n}.
+\]
+We call \(\delta_n\) the normalized discriminant at \(n\).
+For \(n\ge1\) put \(D_n=\rad(|\num(\delta_n)|)\), where \(\num\)
+is the numerator in lowest terms and \(\rad(1)=1\). Thus \(D_n\) is the
+product of the distinct primes dividing the reduced numerator of
+\(\delta_n\). We call this radical the support at \(n\). Infinite order
+gives \(\delta_n v_n\ne0\). The fiber of \(n\) consists of the positive
+indices \(m\) with \(D_m=D_n\) for this pair. For
+the Fibonacci pair the terms \(u_1,u_2,u_3,u_5\) are \(1,1,2,5\),
+yet \(D_1=D_2=D_3=D_5=5\).
+
+Set \(w=w_1\). Rational scaling and exchange of the roots preserve \(w\).
+Since \(\alpha/\beta\ne-1\), their sum \(P\) is nonzero.
+Scaling the sum to one gives the polynomial \(X^2-X+1/w\). Thus \(w\)
+parametrizes these pairs up to the stated equivalence. A classical
+Lehmer pair with squared sum \(a\) and product \(b\) has \(w=a/b\).
+Its root quotient, up to inversion, is determined by
+\(z+z^{-1}=w-2\), so the same formula gives its \(D_n\).
+Call \(w\) admissible if it arises from such a pair. The admissible
+values are the rationals outside \(\{0,1,2,3,4\}\).
+Indeed, if \(z\) is a root of unity, its rational trace \(z+z^{-1}\)
+is an integer between \(-2\) and \(2\). Conversely, each of these
+five traces gives a quotient of finite order.
+
+\begin{theorem}\label{thm:main}
+For all \(i,j\ge1\) one has \(D_{\gcd(i,j)}=\gcd(D_i,D_j)\).
+Every fiber has a least member \(g\) dividing all its members.
+If \(i<j\) and \(D_i=D_j\), then \(j\le13\).
+
+At any positive index \(g\), write \(w_g=A/B\) in lowest terms with
+\(A>0\) and signed \(B\). The complete list of \(k>1\) with
+\(D_{gk}=D_g\) is given by Table~\ref{tab:steps}. All fibers of size
+at least three are given by Table~\ref{tab:fibers}. In particular
+\(6\) is the maximum size, attained only at \(w=1/2\), and \(13\)
+is the sharp bound on the last repeated index.
+\end{theorem}
+\begin{table}[ht]
+\caption{Multiplier tests at \(g\), where \(w_g=A/B\).}\label{tab:steps}
+\centering
+\begin{tabular}{cl}
+\toprule
+\(k\) & Condition for \(D_{gk}=D_g\)\\ \midrule
+2 & \(A\in\{1,2,4\}\)\\
+3 & \(|A-B|\in\{3^e,2\cdot3^e:e\ge0\}\)\\
+4 & \(A/B=4/3\)\\
+5 & \(|A^2-3AB+B^2|\in\{1,5\}\)\\
+7 & \(A/B\in\{1/2,1/5,3/2,5/3,13/4,14/9\}\)\\
+9 & \(A/B=5/2\)\\
+13 & \(A/B=1/2\)\\ \bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\caption{All larger fibers, listed by the original invariant \(w\).
+Radicals follow the order of the parameters in each row.}\label{tab:fibers}
+\centering\small
+\begin{tabular}{lll}
+\toprule
+\(w\) & Indices & Radical\\ \midrule
+\(1/2\) & \(1,2,3,5,7,13\) & \(7\)\\
+\(-1,\ 1/3,\ 1/4,\ 2/5,\ 2/3\)& \(1,2,3,5\)& \(5,11,15,3,5\)\\
+\(4/3\) & \(1,2,3,4\) & \(2\)\\
+\(3/2\) & \(1,3,5,7\) & \(5\)\\
+\(5/2\) & \(1,3,5,9\) & \(3\)\\
+\(3/2,\ 5/2\) & \(2,4,6,10\) & \(15,15\)\\ \midrule
+\(w\in\mathcal T\) & \(1,2,3\) & \(D_1\)\\
+\(4/11\) & \(1,2,5\) & \(10\)\\
+\(11/29,\ 29/11\) & \(1,3,5\) & \(105,15\)\\
+\(1/5\) & \(1,2,7\) & \(19\)\\
+\(5/3,\ 13/4\) & \(1,3,7\) & \(7,3\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+We call \(k\) a multiplier. It passes at \(g\) if \(D_{gk}=D_g\).
+Row \(k\) denotes the row of Table~\ref{tab:steps} with first entry
+\(k\). A fiber with exactly two or three members is called an exact
+pair or an exact triple, respectively.
+In Table~\ref{tab:fibers}, \(\mathcal T\) consists of the admissible reduced \(A/B=w_1\)
+passing the first two rows of Table~\ref{tab:steps}, with
+\(-1,1/4,1/3,2/5,1/2,2/3,4/3\) deleted.
+Its radical in Table~\ref{tab:fibers} is
+\(\rad(|A-4B|/\gcd(|A-4B|,4))\).
+In particular the roots of \(X^2-X+(1+3^e)\), \(e\ge2\), give exact
+triples at \(1,2,3\) with infinitely many distinct radicals.
+For fibers with one or two members, an index \(g\) is the least member
+exactly when \(D_{g/r}\ne D_g\) for every prime \(r\mid g\).
+At a least index the fiber consists of \(g\) and the \(gk\) for which
+\(k>1\) passes at \(g\). For \(g>13\) it consists of \(g\) alone.
+
+\input{context}
+\input{elementary}
+\input{classical}
+\input{composites}
+\input{fibers}
+\input{verification}
+\enlargethispage{2\baselineskip}
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

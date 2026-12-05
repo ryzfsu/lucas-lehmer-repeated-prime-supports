@@ -1,0 +1,33 @@
+\section{Composite multipliers}\label{sec:composites}
+The bound of Section~\ref{sec:classical} also applies to the pair at any \(g\).
+Thus \(4,6,8,9,10,12\) are the only composite multipliers to test.
+If \(D_{gk}=D_g\), all divisors \(d\mid k\) satisfy \(D_{gd}=D_g\).
+For an even multiplier \(k=2m\), row \(2\) must therefore pass at both
+\(g\) and \(gm\). Write \(w_g=A/B\). The positive numerators of \(w_{gm}\)
+at \(m=2,3,4,5\) are, in order,
+\begin{align*}
+ &(A-2B)^2, &&A(A-3B)^2,\\
+ &(A^2-4AB+2B^2)^2, &&A(A^2-5AB+5B^2)^2.
+\end{align*}
+The trace recurrence gives denominator \(B^m\) and numerator congruent
+to \(A^m\) modulo \(B\), so each fraction is reduced.
+
+For \(k=4\) require \(A\in\{1,2,4\}\) and \(|A-2B|=1\) or \(2\).
+Coprimality and the exclusion of \(w_g=1,2,3,4\) leave only \((4,3)\).
+It passes row \(2\) at \(g\) and \(2g\). There the numerator of \(w_{4g}\)
+is \(196\), so \(8\) fails. For \(k=6\), the
+condition \(A(A-3B)^2\in\{1,2,4\}\) with \(A\in\{1,2,4\}\) leaves
+only \(B=1\) and \(w_g=1,2,4\). This excludes \(6\) and \(12\).
+For \(10\), put \(f(B)=A^2-5AB+5B^2\). We need \(A f(B)^2\le4\).
+Negative \(B\) is impossible. For \(A=1,2,4\), respectively, \(f\) is
+already \(11,19,41\) at \(B=2,3,5\) and increases thereafter.
+The remaining coprime cases have \(B=1\) or \((A,B)=(4,3)\).
+The latter has \(L_5=-11\) and fails at five.
+
+For \(k=9\) to pass, the Lehmer pair at \(g\) must be
+9-defective by Section~\ref{sec:classical}. Row \(3\) tests the absolute
+values of \(A-B\) at \(g\) and \(A(A-3B)^2-B^3\) at \(3g\).
+At the three entries \(5/2,7/2,7/3\) of Voutier's table, the two
+signed values are \((3,-3),(5,-1),(4,1)\), respectively.
+Only the first pair passes both tests. This completes
+Table~\ref{tab:steps}.

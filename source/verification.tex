@@ -1,0 +1,37 @@
+\section*{Supplementary calculation}
+The script \texttt{finite\_check.py} evaluates the trace recurrence over
+the rationals. It compares all pairs of indices from \(1\) to \(30\) at
+fourteen parameters from Voutier's finite table and nine further parameters.
+To compare two positive numerators, divide the first by its gcd with
+the second until they are coprime. The quotient left after these divisions
+is one exactly when every prime of the first divides the second.
+Reversing the test gives equality of supports.
+Two recurrences also check all \(34\) prime witnesses in
+Table~\ref{tab:primitive-witnesses}.
+In a single run under Python~3.12.3, the \(10{,}005\) index pairs,
+\(1{,}504\) multiplier comparisons and remaining checks took
+\(0.058\) seconds on an AMD EPYC 9J14 processor.
+The proof of completeness uses the published lists and the arguments above.
+
+\section*{Use of AI tools}
+The author devised the method of proof. Codex (OpenAI, GPT-6 Astra)
+carried out the numerical checks. Antigravity (Google, Gemini 4 Neon
+and Gemini 4 Carbon) and Claude Code (Anthropic, Claude Opus 5.5)
+provided blind reviews. Claude Code (Anthropic, Claude Opus 5.5)
+checked the proofs and the references. The author checked every step
+of the proof and every reference, and takes full responsibility for
+the content of the paper.
+
+\section*{Statements and declarations}
+{\raggedright
+\textbf{Competing interests.} The author has no competing interests.\par
+\textbf{Funding.} No funding was received for this work.\par
+\textbf{Data availability.} The source archive includes the supplementary
+script \texttt{finite\_check.py} and its output \texttt{finite\_check.txt}
+in \texttt{supplement/}. The repository for these files is
+\url{https://github.com/ryzfsu/lucas-lehmer-repeated-prime-supports}
+(release tag and Zenodo DOI pending).
+The theorem of \cite{LSE} and its Lean~4 formalization are archived at
+\url{https://doi.org/10.5281/zenodo.24872784}. Its sources are at
+\url{https://github.com/ryzfsu/quadratic-powers-repeated-prime-supports}.\par}
+% Release tag: TODO. Zenodo DOI: TODO.

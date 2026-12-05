@@ -1,0 +1,60 @@
+Python 3.12.3
+f01529ab00c0f2c9e7fce1d50fbbb8174a36fa4c24d0dc4f905c856cda3d78b2  finite_check.py
+Command: python3 finite_check.py
+Witness row (14, 3, 4) has (p, q, (H[n/p], H[n]) modulo q or 8) [(2, 3, (1, 0)), (7, 71, (39, 0))].
+Witness row (14, 5, 2) has (p, q, (H[n/p], H[n]) modulo q or 8) [(2, 5, (2, 0)), (7, 13, (2, 0))].
+Witness row (14, 7, 2) has (p, q, (H[n/p], H[n]) modulo q or 8) [(2, 7, (1, 0)), (7, 13, (7, 0))].
+Witness row (14, 7, 3) has (p, q, (H[n/p], H[n]) modulo q or 8) [(2, 7, (5, 0)), (7, 41, (35, 0))].
+Witness row (14, 19, 5) has (p, q, (H[n/p], H[n]) modulo q or 8) [(2, 19, (7, 0)), (7, 13, (6, 0))].
+Witness row (14, 22, 9) has (p, q, (H[n/p], H[n]) modulo q or 8) [(2, 11, (5, 0)), (7, 167, (141, 0))].
+Witness row (15, 7, 2) has (p, q, (H[n/p], H[n]) modulo q or 8) [(3, 5, (1, 0)), (5, 11, (3, 0))].
+Witness row (15, 10, 3) has (p, q, (H[n/p], H[n]) modulo q or 8) [(3, 7, (1, 0)), (5, 19, (3, 0))].
+Witness row (18, 1, 2) has (p, q, (H[n/p], H[n]) modulo q or 8) [(2, 5, (3, 0)), (3, 17, (5, 0))].
+Witness row (18, 3, 2) has (p, q, (H[n/p], H[n]) modulo q or 8) [(2, 3, (2, 0)), (3, 19, (2, 0))].
+Witness row (18, 5, 3) has (p, q, (H[n/p], H[n]) modulo q or 8) [(2, 2, (4, 0)), (3, 53, (14, 0))].
+Witness row (24, 3, 2) has (p, q, (H[n/p], H[n]) modulo q or 8) [(2, 7, (4, 0)), (3, 11, (9, 0))].
+Witness row (24, 5, 2) has (p, q, (H[n/p], H[n]) modulo q or 8) [(2, 7, (4, 0)), (3, 11, (9, 0))].
+Witness row (26, 7, 2) has (p, q, (H[n/p], H[n]) modulo q or 8) [(2, 7, (1, 0)), (13, 181, (7, 0))].
+Witness row (30, 1, 2) has (p, q, (H[n/p], H[n]) modulo q or 8) [(2, 5, (2, 0)), (3, 5, (2, 0)), (5, 11, (10, 0))].
+Witness row (30, 2, 3) has (p, q, (H[n/p], H[n]) modulo q or 8) [(2, 7, (3, 0)), (3, 7, (5, 0)), (5, 19, (11, 0))].
+All 34 witnesses in the 16 high-index rows pass both calculations.
+Row (1, 2) has repeated fibers ((1, 2, 3, 5, 7, 13), (4, 8)).
+Row (1, 5) has repeated fibers ((1, 2, 7),).
+Row (3, 2) has repeated fibers ((1, 3, 5, 7), (2, 4, 6, 10)).
+Row (5, 3) has repeated fibers ((1, 3, 7), (2, 4)).
+Row (13, 4) has repeated fibers ((1, 3, 7), (2, 6)).
+Row (14, 9) has repeated fibers ((1, 7),).
+Row (5, 2) has repeated fibers ((1, 3, 5, 9), (2, 4, 6, 10)).
+Row (7, 2) has repeated fibers ((3, 9), (4, 8)).
+Row (7, 3) has repeated fibers ((1, 5), (2, 4), (3, 9)).
+Row (3, 4) has repeated fibers ((1, 3), (2, 6)).
+Row (19, 5) has repeated fibers ().
+Row (22, 9) has repeated fibers ().
+Row (10, 3) has repeated fibers ((4, 8),).
+Row (2, 3) has repeated fibers ((1, 2, 3, 5), (4, 8)).
+Row (4, 3) has repeated fibers ((1, 2, 3, 4), (5, 10)).
+Row (1, -1) has repeated fibers ((1, 2, 3, 5),).
+Row (1, -8) has repeated fibers ((1, 2, 3),).
+Row (29, 11) has repeated fibers ((1, 3, 5),).
+Row (11, 29) has repeated fibers ((1, 3, 5),).
+Row (1, 3) has repeated fibers ((1, 2, 3, 5),).
+Row (1, 4) has repeated fibers ((1, 2, 3, 5),).
+Row (2, 5) has repeated fibers ((1, 2, 3, 5),).
+Row (4, 11) has repeated fibers ((1, 2, 5),).
+The fiber declarations and support gcd law agree with all 10,005 index pairs.
+All seven multiplier tests agree with direct comparisons at positive sources. Counts by multiplier {2: 480, 3: 320, 4: 224, 5: 192, 7: 128, 9: 96, 13: 64}.
+The family B = 1 + 3**e has the stated triple and reduced numerator at e = 2, 3, 4, 5.
+The reduced even-multiplier cases give relative step 4 only at (4, 3).
+Joint 2 and 5 gives ten primitive rows in twelve square tests: [(1, -1), (1, 1), (1, 2), (1, 3), (1, 4), (2, 1), (2, 3), (2, 5), (4, 1), (4, 11)].
+Only (4, 11) fails step 3 after torsion exclusions.
+The Fibonacci and Lucas states return after 24 and 72 steps with the declared divisibility positions.
+The 32 Pell square tests give ten admissible joint 3 and 5 rows: [(1, -1), (1, 2), (1, 3), (1, 4), (2, 3), (2, 5), (3, 2), (5, 2), (11, 29), (29, 11)].
+Only (11, 29) and (29, 11) have exact fiber (1, 3, 5).
+No sporadic triple has a viable powered preimage.
+The generic even-g target 1/4 has four members and all cubic double-test preimages are torsion.
+The two four-member pullbacks are 3/2 and 5/2 at least index 2.
+There is one admissible double-tripling row (5, 2).
+Real tests match all pairs in 8 examples, including the split roots 2 and 1/2.
+Circular square-invariant tests match all pairs in 3 examples.
+Four norm +1 or -1 examples pass. The circular ratio pairs at 1, 2, 3 and 5 are [(3, 5), (1, 15), (5, 27), (3, 125)].
+PASS. All stated finite checks agree with their expected outputs.

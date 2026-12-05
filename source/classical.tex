@@ -1,0 +1,144 @@
+\section{Primitive divisors and the absolute bound}\label{sec:classical}
+
+Apply \eqref{eq:lehmer-support} at the original pair, with \(g=1\).
+Every odd primitive divisor of \(L_n\) avoids \(ABM\) and all earlier
+\(L_j\). It thus divides \(D_n\) and no earlier \(D_i\). For \(n>3\) the
+prime 2 cannot be primitive. Indeed, it divides \(AM\) when \(A\) is
+even, divides no term when \(B\) is even, and otherwise divides
+\(L_3=A-B\). Hence \(D_i=D_n\) with \(i<n\) and \(n>3\)
+forces \(L_n\) to have no primitive divisor.
+
+\begin{lemma}[{\cite[Theorem~1.4]{BHV2001}}]\label{lem:bhv}
+If \(n>30\), then \(L_n\) has a primitive divisor.
+\end{lemma}
+\begin{proof}
+Apply \cite[Theorem~1.4]{BHV2001} to the Lehmer pair
+\((\lambda,\mu)\). Its squared sum \(A\) and product \(B\) are coprime
+nonzero integers, and \(\lambda/\mu\) has infinite order.
+\end{proof}
+
+\begin{lemma}[{\cite[Theorem~1(ii) and Table~2]{Voutier1995}}]\label{lem:voutier95}
+For \(6<n\le30\), \(n\notin\{8,10,12\}\), every \(n\)-defective
+Lehmer pair occurs in \cite[Table~2]{Voutier1995} up to multiplication
+of both roots by a fourth root of unity.
+\end{lemma}
+\begin{proof}
+This is \cite[Theorem~1(ii)]{Voutier1995}, applied to the pair
+of Lemma~\ref{lem:bhv}.
+\end{proof}
+
+Voutier's finite list covers both real and nonreal pairs.
+The real case also follows from \cite[Theorem~1.1(1)]{LSE}.
+A displayed pair
+\((\sqrt a\pm\sqrt b)/2\) has squared sum \(a\) and product \((a-b)/4\).
+If \(a<0\), multiplying both roots by \(i\) changes both signs.
+Thus the invariant of every representative in the tables is
+\begin{equation}\label{eq:table-coordinates}
+ w=\frac{4a}{a-b}.
+\end{equation}
+
+Suppose \(14\le n\le30\) and \(D_i=D_n\) for some \(i<n\).
+The gcd identity gives \(D_{\gcd(i,n)}=D_n\). Hence \(D_{n/p}=D_n\)
+for some prime \(p\mid n/\gcd(i,n)\). Table~\ref{tab:primitive-witnesses}
+rules this out for every defective pair in that range. Its entries
+can be checked by putting \(T_0=2,\ T_1=A-2B\) and
+\[
+ T_{j+2}=(A-2B)T_{j+1}-B^2T_j,\qquad H_j=2B^j-T_j.
+\]
+Indeed \(T_j=\lambda^{2j}+\mu^{2j}\) and \(\delta_j=H_j/(4B^j)\).
+For each tabulated prime \(q\), one has \(q\nmid B\).
+Test \(H_j\equiv0\pmod q\) for odd \(q\) and \(H_j\equiv0\pmod8\)
+for \(q=2\). For example, at \((n,A,B)=(18,5,3)\) one obtains
+\(H_{18}\equiv0\) and \(H_9\equiv4\pmod8\).
+
+\begin{table}[htbp]
+\centering\small
+\caption{All defective cases with \(14\le n\le30\). In each tuple
+the successive primes divide \(D_n\) and avoid \(D_{n/p}\) for the
+prime factors \(p\) of \(n\) in increasing order.}
+\label{tab:primitive-witnesses}
+\begin{tabular}{rcc@{\qquad}rcc}
+\hline
+\(n\)&\((A,B)\)&witness primes&\(n\)&\((A,B)\)&witness primes\\
+\hline
+14 & \((3,4)\)  & \((3,71)\)  & 18 & \((1,2)\)  & \((5,17)\)\\
+14 & \((5,2)\)  & \((5,13)\)  & 18 & \((3,2)\)  & \((3,19)\)\\
+14 & \((7,2)\)  & \((7,13)\)  & 18 & \((5,3)\)  & \((2,53)\)\\
+14 & \((7,3)\)  & \((7,41)\)  & 24 & \((3,2)\)  & \((7,11)\)\\
+14 & \((19,5)\) & \((19,13)\) & 24 & \((5,2)\)  & \((7,11)\)\\
+14 & \((22,9)\) & \((11,167)\)& 26 & \((7,2)\)  & \((7,181)\)\\
+15 & \((7,2)\)  & \((5,11)\)  & 30 & \((1,2)\)  & \((5,5,11)\)\\
+15 & \((10,3)\) & \((7,19)\)  & 30 & \((2,3)\)  & \((7,7,19)\)\\
+\hline
+\end{tabular}
+\end{table}
+
+The same argument applies to the pair at \(g\), whose
+support at index \(j\) is \(D_{gj}\). The bound just proved leaves
+only \(7,11,13\) as possible prime steps \(p\ge7\). Voutier's table
+gives six pairs at \(7\), none at \(11\), and only
+\((1,2)\) at \(13\). In the order of Table~\ref{tab:steps}, the six
+values of \(L_7\) are \(7,1,1,-7,1,-1\), obtained from
+\(L_7=A^3-5A^2B+6AB^2-B^3\). In both cases with \(|L_7|=7\)
+one has \(M=-7\), so \eqref{eq:lehmer-support} gives equality in
+all six cases. The roots of \(X^2-X+2\) realize \((A,B)=(1,2)\).
+Their recurrence \(u_0=0,\ u_1=1,\ u_{j+2}=u_{j+1}-2u_j\) gives
+\(L_{13}=u_{13}=-1\). Their quotient has nonintegral trace \(-3/2\),
+so it has infinite order. Here \(D_1=D_{13}=7\), so the bound \(13\) is sharp.
+
+\subsection*{Parametric families}
+\begin{lemma}[{\cite[Theorem~1 and Table~2]{Voutier2025}}]\label{lem:voutier25}
+Let \(n\in\{3,4,5,6,8,10,12\}\). At \(n=4\) a pair is defective
+exactly when \(|A-2B|=2^k\) for an integer \(k\ge0\).
+At the other six indices the defective pairs are those in the
+parametric families of \cite[Table~2]{Voutier2025}, up to
+multiplication of both roots by a fourth root of unity.
+\end{lemma}
+\begin{proof}
+At \(n\ne4\) this is \cite[Theorem~1]{Voutier2025}.
+At \(4\) use the direct calculation below.
+\end{proof}
+Under
+\eqref{eq:table-coordinates}, the displayed rows at \(3,4,6\) have
+the respective forms \(1+3^\ell/q,\ 2+2^k/q,\ 3+2^k3^\ell/q\).
+At \(4\), \(L_4=A-2B\) is
+coprime to \(L_3=A-B\), and any odd prime dividing \(L_4\) avoids
+\(AM\). If \(2\mid L_4\), then \(2\mid A\). Thus \(4\)-defectiveness
+is equivalent to \(|A-2B|=2^k\), \(k\ge0\).
+For an example of how the two tests differ, take \(w=6\).
+The formula \(2+2^k/q\) gives this value at \((k,q)=(2,1)\),
+outside the parameter range printed for this formula in Table~2
+of arXiv:2411.07909v2 \cite{Voutier2025}. Here \(L_4=4\) and
+\(AM=12\), so the pair is \(4\)-defective, while \(D_1=1,\ D_2=3,\ D_4=6\)
+are distinct.
+The proof of row \(4\) in Section~\ref{sec:composites} uses the
+two doubling tests directly and is independent of this observation.
+At \(5\) and \(10\), let \(S\) be the Fibonacci or the
+Lucas sequence, extended backwards by the same recurrence, and set
+\(\sigma=S_{k-2\varepsilon}/S_k\), \(\varepsilon=\pm1\).
+The two entries give \(w=\sigma\) at \(5\) and \(w=4-\sigma\) at \(10\).
+The Fibonacci family uses \(k\ge3\). The Lucas family uses \(k\ge0\)
+and excludes \((k,\varepsilon)=(0,-1),(1,-1)\).
+At \(8\) the two families give \(w=\rho_{k-\varepsilon}/\pi_k\) and
+\(w=2\pi_{k-\varepsilon}/\rho_k\), where \(\pi,\rho\) are the Pell
+sequences of \cite[\S1.1]{Voutier2025}. At \(12\) the four recurrences
+there give \(w=4\zeta_{k-\varepsilon}/(\zeta_{k-\varepsilon}+
+\zeta_{k+\varepsilon})\), with the index restrictions of Table~2 in
+that paper. By Lemma~\ref{lem:prime-defect}, multiplier \(5\) passes
+exactly for the parameters in the family at \(5\). At each composite \(n\),
+equality with \(D_1\) requires equality at every divisor of \(n\).
+The tests in the next section retain only \(w=4/3\) at \(4\) and
+exclude every row at \(6,8,10,12\) for this comparison.
+Together with the prime tests in Section~\ref{sec:elementary}, they
+decide support equality at all seven parametric indices directly.
+
+The Lucas entry \((k,\varepsilon)=(1,1)\), restored in
+\cite{Voutier2025}, gives \(\sigma=-1\).
+At \(5\) it gives the golden-ratio pair \(w=-1\). At \(10\) it gives
+the companion \(w=5\), where \(D_1=1\) and \(D_{10}=55\).
+The golden-ratio pair itself has \(L_{10}=55\) with primitive divisor
+\(11\). It occurs again in the corrected table at \(12\) through
+\((a,b)=(1,5)\) \cite[\S\S1.3.3, 1.3.6, 1.3.7]{Voutier2025}.
+Here \(\delta_n=-5F_n^2/(4(-1)^n)\), where \(F_n\) is the Fibonacci
+number. Its first fiber has \(D_1=D_2=D_3=D_5=5\). The pair is
+\(12\)-defective, and \(F_{12}=144\) gives \(D_{12}=30\).
